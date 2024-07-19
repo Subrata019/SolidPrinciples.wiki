@@ -1,3 +1,16 @@
+A class should have one and only one reason to change, meaning that a class should have only one job.
+ 
+## What it means?
+A class should be responsible for only one actor or entity. If a class is catering to multiple actors/entities, it could be breaking the single responsibility principle.
+ 
+## Advantages
+* **Enhanced readability:** Small & clean classes.
+* **Improved maintainability:** Changes are isolated to specific aspect of the application.
+* **Simplified testing:** Classes can be tested in isolation making unit testing more straight forward & reliable.
+* **Reduced risk of errors:** By isolating responsibilities, changes to one part of the system will not induces errors in unrelated areas.
+* **Better reusability:** Classes more focused on a single responsibility are more likely to be reusable in other parts of the application.
+
+## Pitfalls
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:dt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882"
 xmlns="http://www.w3.org/TR/REC-html40">
@@ -10,60 +23,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 <body lang=en-IN style='font-family:Calibri;font-size:11.0pt'>
 <!--StartFragment-->
-
-<div style='direction:ltr;border-width:100%'>
-
-<div style='direction:ltr;margin-top:0in;margin-left:0in;width:10.1659in'>
-
-<div style='direction:ltr;margin-top:0in;margin-left:0in;width:10.1659in'>
-
-<p style='margin:0in;font-family:Calibri;font-size:18.0pt'><span
-style='font-weight:bold'>Single Responsibility Principle</span></p>
-
-<p style='margin:0in;font-family:Calibri;font-size:10.0pt'>A class should have
-one and only one reason to change, meaning that a class should have only one
-job.</p>
-
-<p style='margin:0in;font-family:Calibri;font-size:10.0pt'>&nbsp;</p>
-
-<p style='margin:0in;font-family:Calibri;font-size:14.0pt'><span
-style='font-weight:bold'>What it means?</span></p>
-
-<p style='margin:0in;font-family:Calibri;font-size:10.0pt'>A class should be
-responsible for only one actor or entity. If a class is catering to multiple
-actors/entities, it could be breaking the single responsibility principle.</p>
-
-<p style='margin:0in;font-family:Calibri;font-size:10.0pt'>&nbsp;</p>
-
-<p style='margin:0in;font-family:Calibri;font-size:14.0pt'><span
-style='font-weight:bold'>Advantages</span></p>
-
-<p style='margin:0in;font-family:Calibri;font-size:10.0pt;color:#292929'><span
-style='font-weight:bold'>Enhanced readability:</span> small &amp; clean
-classes.</p>
-
-<p style='margin:0in;font-family:Calibri;font-size:10.0pt;color:#292929'><span
-style='font-weight:bold'>Improved maintainability:</span> changes are isolated
-to specific aspect of the application.</p>
-
-<p style='margin:0in;font-family:Calibri;font-size:10.0pt;color:#292929'><span
-style='font-weight:bold'>Simplified testing:</span> Classes can be tested in
-isolation making unit testing more straight forward &amp; reliable.</p>
-
-<p style='margin:0in;font-family:Calibri;font-size:10.0pt;color:#292929'><span
-style='font-weight:bold'>Reduced risk of errors:</span> By isolating
-responsibilities, changes to one part of the system will not induces errors in
-unrelated areas.</p>
-
-<p style='margin:0in;font-family:Calibri;font-size:10.0pt'><span
-style='font-weight:bold'>Better reusability:</span> Classes more focused on a
-single responsibility are more likely to be reusable in other parts of the
-application.</p>
-
-<p style='margin:0in;font-family:Calibri;font-size:10.0pt'>&nbsp;</p>
-
-<p style='margin:0in;font-family:Calibri;font-size:14.0pt'><span
-style='font-weight:bold'>Pitfalls</span></p>
 
 <div style='direction:ltr'>
 
@@ -83,50 +42,19 @@ Misalignment with Other Principles | Striving for SRP   might sometimes conflict
 
 </div>
 
-<p style='margin:0in;font-family:Calibri;font-size:14.0pt'>&nbsp;</p>
-
-<p style='margin:0in;font-family:Calibri;font-size:14.0pt'><span
-style='font-weight:bold'>Example Explained</span></p>
-
-<p style='margin:0in;font-family:Calibri;font-size:10.0pt'>Book class in
-WithOutSRP folder violates the single responsibility principle by handling
-multiple responsibilities holding book data, saving book data to database,
-printing &amp; emailing.</p>
-
-<p style='margin:0in;font-family:Calibri;font-size:10.0pt'>&nbsp;</p>
-
-<p style='margin:0in;font-family:Calibri;font-size:10.0pt'>In the refactored
-example in WithSRP folder:</p>
-
-<ul type=disc style='direction:ltr;unicode-bidi:embed;margin-top:0in;
- margin-bottom:0in'>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-family:Calibri;font-size:10.0pt'>The Book class is only
-     responsible for holding book data.</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-family:Calibri;font-size:10.0pt'>The BookRepository class is
-     responsible for saving book data to a database.</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-family:Calibri;font-size:10.0pt'>The PrintingService class is
-     responsible for printing.</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-family:Calibri;font-size:10.0pt'>The EmailService class is
-     responsible for sending email notifications.</span></li>
-</ul>
-
-<p style='margin:0in;margin-left:.375in;font-family:Calibri;font-size:10.0pt'>&nbsp;</p>
-
-<p style='margin:0in;font-family:Calibri;font-size:10.0pt'>By separating these
-responsibilities, each class now has a single reason to change, making the
-system more modular, maintainable, and easier to understand.</p>
-
-</div>
-
-</div>
-
-</div>
-
 <!--EndFragment-->
 </body>
 
 </html>
+
+## Example Explained
+Book class in WithOutSRP folder violates the single responsibility principle by handling multiple responsibilities holding book data, saving book data to database, printing & emailing.
+ 
+In the refactored example in WithSRP folder:
+* The Book class is only responsible for holding book data.
+* The BookRepository class is responsible for saving book data to a database.
+* The PrintingService class is responsible for printing.
+* The EmailService class is responsible for sending email notifications.
+ 
+By separating these responsibilities, each class now has a single reason to change, making the system more modular, maintainable, and easier to understand.
+
