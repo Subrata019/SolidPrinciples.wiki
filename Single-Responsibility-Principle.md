@@ -50,7 +50,7 @@ Misalignment with Other Principles | Striving for SRP   might sometimes conflict
 ## Example Explained
 Book class in WithOutSRP folder violates the single responsibility principle by handling multiple responsibilities holding book data, saving book data to database, printing & emailing.
  
-In the refactored example in WithSRP folder:
+In the refactored example in the WithSRP folder:
 * The Book class is only responsible for holding book data.
 * The BookRepository class is responsible for saving book data to a database.
 * The PrintingService class is responsible for printing.
