@@ -1,6 +1,6 @@
 Objects or entities should be open for extension but closed for modification.
  
-## What it means?
+## What does it means?
 It means that the behaviour of a module should be extendable without modifying its source code.
  
 ## Advantages
