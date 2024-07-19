@@ -5,8 +5,8 @@ The SOLID principles are a set of five design principles in object-oriented prog
 Using SOLID principles in software design provides several key benefits that contribute to creating robust, maintainable, and scalable systems. Here’s why applying these principles is advantageous:
  
 ### Enhanced Maintainability
-•	**Benefit:** SOLID principles promote a modular design where each component has a well-defined responsibility and interacts with others through abstractions. This modularity makes it easier to understand, maintain, and modify code.
-•	**Example:** Changes to one part of the system are less likely to impact other parts, reducing the risk of introducing bugs when updating or refactoring code.
+* **Benefit:** SOLID principles promote a modular design where each component has a well-defined responsibility and interacts with others through abstractions. This modularity makes it easier to understand, maintain, and modify code.
+* **Example:** Changes to one part of the system are less likely to impact other parts, reducing the risk of introducing bugs when updating or refactoring code.
  
 ### Improved Flexibility
 •	**Benefit:** By following SOLID principles, especially the Open/Closed Principle and Dependency Inversion Principle, the system is designed to be extended rather than modified. This flexibility allows new features to be added with minimal changes to existing code.
