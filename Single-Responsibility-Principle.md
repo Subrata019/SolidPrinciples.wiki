@@ -1,6 +1,6 @@
 A class should have one and only one reason to change, meaning that a class should have only one job.
  
-## What it means?
+## What does it mean?
 A class should be responsible for only one actor or entity. If a class is catering to multiple actors/entities, it could be breaking the single responsibility principle.
  
 ## Advantages
