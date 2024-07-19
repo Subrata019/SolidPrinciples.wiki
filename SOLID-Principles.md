@@ -1,4 +1,3 @@
-# SOLID Principles
 The SOLID principles are a set of five design principles in object-oriented programming that help create more understandable, flexible, and maintainable software systems. These principles aim to improve the design of software and make it easier to manage and evolve.
  
 ## Why use SOLID Principles?
