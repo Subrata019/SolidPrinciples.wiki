@@ -8,7 +8,7 @@ It states that objects of a superclass should be replaceable with objects of a s
 * **Promote Robustness:** LSP promotes a more robust system where components can be substituted without causing the system to fail.
 * **Facilitate Code Reusability:** LSP encourages the design of classes in a way that maximizes reuse. Subclasses can extend the functionality of super classes without altering their expected behaviour, making it easier to reuse existing code.
 * **Enhance Maintainability:** Easier to maintain and extend the code. Changes in one part of the hierarchy do not introduce side effects in other parts.
-*** Enable Polymorphism:** LSP is fundamental to achieving true polymorphism in object-oriented programming. It ensures that polymorphic behaviour is predictable and reliable.
+* **Enable Polymorphism:** LSP is fundamental to achieving true polymorphism in object-oriented programming. It ensures that polymorphic behaviour is predictable and reliable.
  
 ## Pitfalls
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
